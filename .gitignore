@@ -1,0 +1,38 @@
+# local-only notes and assistant instructions
+docs/
+PROJECT_INSTRUCTIONS.md
+CLAUDE.md
+.claude/
+
+# recordings stay local
+recordings/
+
+# rust
+target/
+
+# node
+node_modules/
+dist/
+
+# python
+__pycache__/
+.venv/
+*.pyc
+.ipynb_checkpoints/
+
+# models and weights
+*.onnx
+*.pt
+
+# images and video
+*.jpg
+*.png
+*.mp4
+
+# secrets
+.env
+*.key
+*.pem
+
+# os
+.DS_Store
