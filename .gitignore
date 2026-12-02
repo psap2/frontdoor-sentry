@@ -7,6 +7,10 @@ CLAUDE.md
 # recordings stay local
 recordings/
 
+# experimenting learning with Kalman filter 
+/experiments
+
+
 # rust
 target/
 

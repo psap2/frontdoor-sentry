@@ -1,0 +1,12 @@
+[package]
+name = "diy-sentry"
+version = "0.1.0"
+edition = "2021"
+description = "Homemade security sentry using a Radar + camera sensor fusion"
+
+[dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+rand_distr = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
