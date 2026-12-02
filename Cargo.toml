@@ -5,6 +5,7 @@ edition = "2021"
 description = "Homemade security sentry using a Radar + camera sensor fusion"
 
 [dependencies]
+nalgebra = "0.33.3"
 rand = "0.8"
 rand_chacha = "0.3"
 rand_distr = "0.4"
