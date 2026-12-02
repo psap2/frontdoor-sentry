@@ -92,6 +92,14 @@ pub fn by_name(name: &str) -> Option<Scenario> {
                 ],
             }],
         }),
+        "run-to-door" => Some(Scenario {
+            name: "run-to-door",
+            duration: 2.7,
+            paths: vec![Path {
+                id: 1,
+                waypoints: vec![wp(0.0, 0.5, 5.5), wp(1.7, 0.0, 0.5)],
+            }],
+        }),
         _ => None,
     }
 }
